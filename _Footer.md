@@ -1,0 +1,1 @@
+DigiPan Next - GPLv3 - 73 de HG0MV
