@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased (in `main`, not yet in a download)
+- **TX level** button (title strip): sets the transmit audio level, automatically (needs CAT) or with a slider, see [Audio Setup](Audio-setup).
+- **Size** button (title strip): interface size 100 % or 150 %.
+- The **Lookup** window appears at once when it is opened from the log bar.
+- No compiler warnings on the Linux and Windows builds.
+- Windows: fixed a link error with the MinGW-w64 of Ubuntu 24.04.
+
 ## 0.6
 - **SNAP** button: saves the waterfall picture as a BMP file (`digipan_snap_<date>_<time>.bmp`) in your home folder.
 - The whole main window is now drawn off-screen and copied in one step, so full redraws (e.g. after pressing a macro button) no longer flicker.

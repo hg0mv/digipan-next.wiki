@@ -26,6 +26,10 @@ az asztali alkalmazásoknak, különben a vízesés üres marad.
 7. **Log QSO**: ADIF naplóba ment (`~/digipan_log.adi`, Windows: `%USERPROFILE%\digipan_log.adi`).
 8. **Hangszint**: úgy állítsd, hogy a rádió ALC kijelzője ne mozduljon. Túlvezérlés esetén a jel szétfröccsen a sávban.
 
+## Még kiadatlan újdonságok (a `main` ágban)
+- **TX level** gomb (felső sáv): a kimenő hangszint beállítása, hogy a rádió ALC-je ne működjön. **Automatic** (CAT kell): folyamatos hanggal lépésenként emeli a szintet, és az ALC, teljesítmény, SWR alapján áll meg. **Manual**: csúszkával. A talált szintet az **Apply** menti. Esc, 3 feletti SWR vagy 60 s leállítja a hangot. Először műterhelésen próbáld ki.
+- **Size** gomb: 100 % vagy 150 % méret (nagyobb betűk és gombok).
+
 ## Újdonságok a 0.6-ban
 - **Külön TX hangkimenet**: az *Audio input* menü **OUTPUT (TX)** oszlopában.
 - **Független PTT és CAT**: PTT VOX, CAT, RTS vagy DTR; **Test PTT (1 s)**; **Keep on: DTR/RTS +V** az ezekről a vonalakról táplált illesztőkhöz.

@@ -33,6 +33,13 @@ Please report problems and your experience: Linux distribution and version (or W
 - [ ] The picture is sharp at your screen resolution and scaling
 - [ ] Please add the Windows version, audio device name and COM port chip (Silicon Labs, FTDI ...)
 
+## Not yet released (build from `main`)
+- [ ] TX level, Manual: the tone keys the radio, the slider changes the drive, ALC / power / SWR are shown with CAT
+- [ ] TX level, Automatic: at the found level the radio's ALC meter does not move
+- [ ] Esc, closing the dialog and the 60 s limit all release the PTT
+- [ ] Apply keeps the level after a restart
+- [ ] The Size button switches between 100 % and 150 %
+
 ## New in 0.6
 - [ ] The *Audio input* menu has an OUTPUT (TX) column; a chosen output is used for TX and kept after a restart
 - [ ] Unplugged output: "Not found: ..." and the radio is not keyed

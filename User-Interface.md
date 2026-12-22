@@ -4,6 +4,10 @@
 Program name and version, the current mode (BPSK31, PskDX, PskDX-deep) and a status lamp: **RX** (green, lit when audio is running) or
 **TX** (red, transmitting). A **PSKR** lamp shows that PSK Reporter upload is on.
 
+The title strip also has two buttons (not yet in the 0.6 download):
+- **Size**: switches the interface between 100 % and 150 % (larger font, buttons and waterfall). The default is 150 % on a screen of at least 1400x1000 (config `uiscale`).
+- **TX level**: transmit audio level, see [Audio Setup](Audio-setup).
+
 ## Top row
 | Item | Function |
 |---|---|
