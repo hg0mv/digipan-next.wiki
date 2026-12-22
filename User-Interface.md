@@ -1,18 +1,18 @@
 # User Interface
 
 ## Header
-Program name, the current mode (BPSK31, PskDX, PskDX-deep) and a status chip: **RX** (green, audio running),
-**TX** (red, transmitting) or **idle**. A **PSKR** chip shows that PSK Reporter upload is on.
+Program name and version, the current mode (BPSK31, PskDX, PskDX-deep) and a status lamp: **RX** (green, lit when audio is running) or
+**TX** (red, transmitting). A **PSKR** lamp shows that PSK Reporter upload is on.
 
 ## Top row
 | Item | Function |
 |---|---|
-| Audio input | opens the list of audio devices |
+| Audio input | opens the list of audio devices: **INPUT (RX)** and **OUTPUT (TX)** columns |
 | Refresh | scans the audio devices again |
 | Colors | waterfall colour map: Vivid, Classic, Heat |
 | Mode | cycles BPSK31 - PskDX - PskDX-deep |
 | PSK Reporter | opens the [PSK Reporter](PSK-Reporter) window |
-| Tuning | the tuned audio frequency in Hz |
+| TUNE | the tuned audio frequency in Hz, on an amber seven-segment display |
 
 ## Waterfall
 - **Left click**: tune to the signal. You can drag to fine tune.
@@ -30,8 +30,11 @@ Program name, the current mode (BPSK31, PskDX, PskDX-deep) and a status chip: **
 | Macros | opens the [macro editor](Macros) |
 | Radio | opens the [radio settings](Radio-Control) |
 | TX | start / stop transmission (turns red while transmitting) |
-| AFC on/off | automatic frequency control |
+| AFC | automatic frequency control on / off |
+| SNAP | saves the waterfall picture as a BMP file (`digipan_snap_<date>_<time>.bmp`) in your home folder |
 | Auto TX | switch TX off automatically when the text is sent |
+
+Keys that switch something on and off have a lamp that lights green when on.
 
 The status line shows the centre frequency, the span and the radio state.
 

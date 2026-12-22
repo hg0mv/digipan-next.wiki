@@ -16,15 +16,15 @@ DigiPan Next runs on **Windows 10 and 11 (64 bit)**.
 1. **Settings - Privacy and security - Microphone**: allow **desktop apps to access the microphone**.
    If this is off the program receives only silence and the waterfall stays empty. The USB sound card of the radio is a microphone for Windows.
 2. Pick the radio's sound card in **Audio input**, for example `Microphone (USB Audio CODEC)`.
-3. Transmit audio goes automatically to the matching output: `Speakers (USB Audio CODEC)`. The match uses the name in the last parentheses.
-   If it goes to the wrong output, add `txdevice=USB Audio CODEC` (a part of the output device name) to the config file.
+3. By default (**Same as input**) transmit audio goes to the matching output, `Speakers (USB Audio CODEC)`; the match uses the name in the last parentheses.
+   If it goes to the wrong output, choose it in the **OUTPUT (TX)** column of the *Audio input* menu.
 4. Set the output volume in the Windows sound settings so that the ALC of the radio does not move.
    Turn off **Audio enhancements** in the device properties.
 
 ## CAT (Yaesu FT-891 example)
 1. Connect the radio by USB. The COM port appears in **Device Manager - Ports (COM & LPT)**, for example `COM5`.
-2. **Radio**: PTT = CAT, type `891`, pick **Yaesu FT-891**, port `COM5` (the **Next** button steps through the found ports),
-   baud as in the radio menu 05-06, then **Apply**.
+2. **Radio**: CAT = *On*, type `891`, pick **Yaesu FT-891**, port `COM5` (the **Next** button steps through the found ports),
+   baud *Default* or as in radio menu 05-06, PTT = *CAT*, then **Apply**. See [Radio Control](Radio-Control) for RTS/DTR PTT and *Keep on*.
 3. If the Windows firewall asks about `rigctld.exe`: it only talks to 127.0.0.1 on your own computer, allow or deny, both work.
 
 ## Files

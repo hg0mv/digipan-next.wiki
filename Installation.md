@@ -15,14 +15,14 @@ sudo apt install build-essential libx11-dev libasound2-dev libhamlib-utils curl
 Build and run:
 
 ```
-tar xzf digipan-next-0.5.tar.gz
-cd digipan-next-0.5
+tar xzf digipan-next-0.6.tar.gz
+cd digipan-next-0.6
 make
 ./digipan -c HG0MV          # use your own callsign
 sudo make install           # optional: installs to /usr/local/bin
 ```
 
-Uninstall with `sudo make uninstall`. Two compiler warnings (misleading indentation, `draw_spectrum`) are harmless.
+Uninstall with `sudo make uninstall`. The compiler warnings (misleading indentation, unused `draw_spectrum`, format truncation) are harmless.
 
 On Wayland the window can look odd. Log in with the **Ubuntu on Xorg** session if you see problems.
 
@@ -38,7 +38,7 @@ Settings are saved in `~/.config/digipan/config`.
 
 ## Windows 10 / 11 (64 bit)
 
-1. Download the Windows zip and unpack it into a folder, for example `C:\Radio\DigiPan`.
+1. Download the Windows zip from the [releases](https://github.com/hg0mv/digipan-next/releases) page and unpack it into a folder, for example `C:\Radio\DigiPan`.
 2. Start `digipan.exe`. No installation is needed.
 3. Keep the `hamlib\bin` folder next to `digipan.exe` if you want CAT PTT.
 

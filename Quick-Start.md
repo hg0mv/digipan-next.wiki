@@ -3,8 +3,8 @@
 1. **Audio input**: click the *Audio input* field at the top and pick the sound card of your radio
    (for example USB Audio CODEC, Digirig, SignaLink). See [Audio Setup](Audio-Setup).
 2. Click the signal on the **waterfall** to tune to it. The AFC follows the station.
-3. **Radio** button: choose your radio, serial port and baud rate, then *Apply*.
-   Without this you can still work with VOX or manual PTT. See [Radio Control](Radio-Control).
+3. **Radio** button: switch **CAT** on and choose your radio, serial port and baud rate, choose the **PTT** method (VOX, CAT, RTS or DTR), then *Apply*. **Test PTT (1 s)** checks it.
+   Without CAT you can still use VOX or the RTS/DTR line. See [Radio Control](Radio-Control).
 4. Enter your callsign in the Radio window (or start with `digipan -c CALL`).
 5. **Transmit**: press the **TX** button or an **F1-F8** macro. Type in the TX line.
    **Esc** stops the transmission immediately. With **Auto TX** the program switches TX off when the text has been sent.

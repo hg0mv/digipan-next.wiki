@@ -3,7 +3,7 @@
 A **DigiPan Next** ingyenes BPSK31 és PskDX adó-vevő program Linuxra és Windowsra (C nyelven, GPLv3). Vízesés, többcsatornás dekódolás, AFC,
 CAT PTT (Hamlib rigctld, a program maga indítja), makrók, ADIF napló és PSK Reporter.
 
-> **0.5-ös verzió.** Az első adást műantennára végezd. Saját felelősségre használható.
+> **0.6-os verzió.** Letöltés: [releases](https://github.com/hg0mv/digipan-next/releases). Az első adást műantennára végezd. Saját felelősségre használható.
 
 ## Telepítés
 **Linux (Ubuntu/Debian):**
@@ -19,12 +19,19 @@ az asztali alkalmazásoknak, különben a vízesés üres marad.
 ## Használat röviden
 1. **Audio input**: válaszd ki a rádió hangkártyáját.
 2. Kattints a vízesésen a jelre, az AFC követi az állomást.
-3. **Radio** gomb: rádiótípus, soros port (Linux `/dev/ttyUSB0`, Windows `COM5`), sebesség, majd **Apply**. Hamlib modell FT-891-hez: 1036.
+3. **Radio** gomb: **CAT** On, rádiótípus, soros port (Linux `/dev/ttyUSB0`, Windows `COM5`), sebesség (**Default** is lehet), **PTT**: VOX, CAT, RTS vagy DTR, majd **Apply**. A **Test PTT (1 s)** ellenőrzi. Hamlib modell FT-891-hez: 1036.
 4. **TX** gomb vagy F1-F8 makró az adáshoz, **Esc** azonnal leállítja. Az **Auto TX** a szöveg végén kikapcsolja az adást.
 5. **Mode** gomb: BPSK31, PskDX, PskDX-deep. PskDX-nél az **Enter** küldi a szöveget.
 6. **Auto RX** (csak BPSK31): 500-3000 Hz között magától keres jeleket és csatornát nyit nekik.
 7. **Log QSO**: ADIF naplóba ment (`~/digipan_log.adi`, Windows: `%USERPROFILE%\digipan_log.adi`).
 8. **Hangszint**: úgy állítsd, hogy a rádió ALC kijelzője ne mozduljon. Túlvezérlés esetén a jel szétfröccsen a sávban.
+
+## Újdonságok a 0.6-ban
+- **Külön TX hangkimenet**: az *Audio input* menü **OUTPUT (TX)** oszlopában.
+- **Független PTT és CAT**: PTT VOX, CAT, RTS vagy DTR; **Test PTT (1 s)**; **Keep on: DTR/RTS +V** az ezekről a vonalakról táplált illesztőkhöz.
+- **SNAP** gomb: a vízesés képét BMP fájlba menti a saját mappádba.
+- **Új, előlap-stílusú megjelenés** borostyánszínű frekvenciakijelzővel és állapotlámpákkal.
+- A teljes újrarajzolás már nem villog.
 
 ## Újdonságok a 0.5-ben
 - **Kattintás a hívójelre** a vett szövegben: bekerül a Call mezőbe.

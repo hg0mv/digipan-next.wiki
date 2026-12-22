@@ -4,7 +4,7 @@
 It has a waterfall display, multi-channel decoding, automatic frequency control (AFC), CAT PTT through Hamlib,
 TX macros, an ADIF log and PSK Reporter integration.
 
-> **Version 0.5.** Please try transmitting into a dummy load first. Use at your own risk.
+> **Version 0.6.** Download: [releases](https://github.com/hg0mv/digipan-next/releases). Please try transmitting into a dummy load first. Use at your own risk.
 > Hungarian summary: [Magyar összefoglaló](Magyar-osszefoglalo)
 
 ## Features
@@ -14,7 +14,9 @@ TX macros, an ADIF log and PSK Reporter integration.
 - **PskDX**: an experimental, non-standard weak-signal mode (see [PskDX](PskDX))
 - **Phase scope** and AFC indicator for BPSK31, three waterfall colour maps
 - **Click a callsign** in the received text, **HamQTH lookup** of name, QTH and distance
-- **CAT PTT** with Hamlib `rigctld`, started and stopped by the program itself
+- **CAT PTT** with Hamlib `rigctld`, started and stopped by the program itself; PTT also by VOX or the RTS/DTR line
+- A separate sound card for transmit audio, if wanted
+- **SNAP**: saves the waterfall picture
 - **Macros** F1-F8 with automatic call, name and QTH fill-in
 - **QSO log** in ADIF format, with a dupe check
 - **PSK Reporter**: uploads your reception reports and shows who heard you

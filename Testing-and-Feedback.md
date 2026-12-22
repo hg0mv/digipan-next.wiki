@@ -33,6 +33,15 @@ Please report problems and your experience: Linux distribution and version (or W
 - [ ] The picture is sharp at your screen resolution and scaling
 - [ ] Please add the Windows version, audio device name and COM port chip (Silicon Labs, FTDI ...)
 
+## New in 0.6
+- [ ] The *Audio input* menu has an OUTPUT (TX) column; a chosen output is used for TX and kept after a restart
+- [ ] Unplugged output: "Not found: ..." and the radio is not keyed
+- [ ] CAT On with PTT CAT, RTS and DTR: **Test PTT (1 s)** keys the radio
+- [ ] CAT Off with PTT RTS/DTR: the line is high only while transmitting
+- [ ] Keep on DTR/RTS with an interface powered from that line: the radio answers
+- [ ] Baud *Default* and a fixed baud both work; the window stays responsive if the radio does not answer
+- [ ] SNAP saves a BMP that opens in an image viewer
+
 ## New in 0.5
 - [ ] A click on a callsign in the received text fills Call; other words do nothing
 - [ ] Lookup with a HamQTH login or API key fills Name and QTH (yellow), and shows country and distance
