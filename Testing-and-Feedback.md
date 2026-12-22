@@ -39,6 +39,7 @@ Please report problems and your experience: Linux distribution and version (or W
 - [ ] Esc, closing the dialog and the 60 s limit all release the PTT
 - [ ] Apply keeps the level after a restart
 - [ ] The Size button switches between 100 % and 150 %
+- [ ] PSK Reporter → Map: the receivers are in the right place; zoom, drag, world map, Esc
 
 ## New in 0.6
 - [ ] The *Audio input* menu has an OUTPUT (TX) column; a chosen output is used for TX and kept after a restart

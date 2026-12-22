@@ -29,6 +29,7 @@ az asztali alkalmazásoknak, különben a vízesés üres marad.
 ## Még kiadatlan újdonságok (a `main` ágban)
 - **TX level** gomb (felső sáv): a kimenő hangszint beállítása, hogy a rádió ALC-je ne működjön. **Automatic** (CAT kell): folyamatos hanggal lépésenként emeli a szintet, és az ALC, teljesítmény, SWR alapján áll meg. **Manual**: csúszkával. A talált szintet az **Apply** menti. Esc, 3 feletti SWR vagy 60 s leállítja a hangot. Először műterhelésen próbáld ki.
 - **Size** gomb: 100 % vagy 150 % méret (nagyobb betűk és gombok).
+- **Térkép** a téged hallókról: PSK Reporter ablak, **Map** gomb. Saját, offline térkép a lokátorod körül (vagy világtérkép), a pontok színe az SNR; görgő: nagyítás, húzás: mozgatás, Esc: bezárás.
 - **Auto RX**: keskeny vevőszűrő mellett már nem nyit csatornát a zajra.
 
 ## Újdonságok a 0.6-ban

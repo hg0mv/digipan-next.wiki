@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased (in `main`, not yet in a download)
+- **Map** of the stations that heard you, see [PSK Reporter](PSK-Reporter).
 - **TX level** button (title strip): sets the transmit audio level, automatically (needs CAT) or with a slider, see [Audio Setup](Audio-setup).
 - **Auto RX** no longer opens channels on noise when the receiver filter is narrower than 500-3000 Hz.
 - **Size** button (title strip): interface size 100 % or 150 %.

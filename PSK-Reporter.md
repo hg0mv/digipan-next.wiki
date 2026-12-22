@@ -16,6 +16,8 @@ Shows who heard you in the last 30-360 minutes: callsign, locator, distance in k
 It needs `curl` (on Windows the built-in `curl.exe` of Windows 10/11 is used).
 PSK Reporter asks for at most one query every 5 minutes. The optional **Contact** field (your e-mail address) is sent to the service as contact information.
 
+The **Map** button (not yet in the 0.6 download) shows those receivers on the program's own offline map: azimuthal around your locator with distance rings, or a world map. One dot per receiver, coloured by SNR; point at it for distance, bearing, SNR, frequency and time. The wheel zooms, dragging moves, **Fit** shows everything, Esc closes. Map data: Natural Earth (public domain).
+
 ## Test mode
 Put `pskrtest=1` in the config file. The reports go to the same server with the test flag and are **not** stored in the database.
 You can see them at <https://pskreporter.info/cgi-bin/psk-analysis.pl>. The page matches your public IP address, and the program sends over IPv4 only,
