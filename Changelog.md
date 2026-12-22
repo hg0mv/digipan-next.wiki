@@ -2,6 +2,7 @@
 
 ## Unreleased (in `main`, not yet in a download)
 - **TX level** button (title strip): sets the transmit audio level, automatically (needs CAT) or with a slider, see [Audio Setup](Audio-setup).
+- **Auto RX** no longer opens channels on noise when the receiver filter is narrower than 500-3000 Hz.
 - **Size** button (title strip): interface size 100 % or 150 %.
 - The **Lookup** window appears at once when it is opened from the log bar.
 - No compiler warnings on the Linux and Windows builds.
