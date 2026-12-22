@@ -2,6 +2,17 @@
 
 ## Linux (Ubuntu / Debian)
 
+### Ready-made program (x86_64)
+Download `digipan-next-0.7-linux-x86_64.tar.gz` from the [releases](https://github.com/hg0mv/digipan-next/releases) page:
+
+```
+sudo apt install libhamlib-utils curl
+tar xzf digipan-next-0.7-linux-x86_64.tar.gz
+cd digipan-next-0.7-linux-x86_64
+./digipan -c HG0MV          # use your own callsign
+```
+
+### Building from source
 Install the needed packages:
 
 ```
