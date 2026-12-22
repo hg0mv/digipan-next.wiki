@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased (in `main`, not yet in a download)
+## 0.7
 - **Map** of the stations that heard you, see [PSK Reporter](PSK-Reporter).
 - The phase scope points no longer appear outside its frame.
 - **TX level** button (title strip): sets the transmit audio level, automatically (needs CAT) or with a slider, see [Audio Setup](Audio-setup).

@@ -16,7 +16,7 @@ make windows
 ```
 With llvm-mingw you can set `WINCC` and `WINDRES`, for example `make windows WINCC=x86_64-w64-mingw32-gcc WINDRES=x86_64-w64-mingw32-windres`.
 
-Note: the 0.6 source archive does not link with the MinGW-w64 of Ubuntu 24.04 (`undefined reference to __imp__set_fmode`). This is fixed on the `main` branch.
+Note: the 0.6 source archive does not link with the MinGW-w64 of Ubuntu 24.04 (`undefined reference to __imp__set_fmode`). This is fixed in 0.7.
 
 ## Windows exe on Windows (MSYS2 MinGW64)
 ```

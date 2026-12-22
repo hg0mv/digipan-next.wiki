@@ -4,7 +4,7 @@
 It has a waterfall display, multi-channel decoding, automatic frequency control (AFC), CAT PTT through Hamlib,
 TX macros, an ADIF log and PSK Reporter integration.
 
-> **Version 0.6.** Download: [releases](https://github.com/hg0mv/digipan-next/releases). Please try transmitting into a dummy load first. Use at your own risk.
+> **Version 0.7.** Download: [releases](https://github.com/hg0mv/digipan-next/releases). Please try transmitting into a dummy load first. Use at your own risk.
 > Hungarian summary: [Magyar összefoglaló](Magyar-osszefoglalo)
 
 ## Features
@@ -16,10 +16,12 @@ TX macros, an ADIF log and PSK Reporter integration.
 - **Click a callsign** in the received text, **HamQTH lookup** of name, QTH and distance
 - **CAT PTT** with Hamlib `rigctld`, started and stopped by the program itself; PTT also by VOX or the RTS/DTR line
 - A separate sound card for transmit audio, if wanted
+- **TX level**: sets the transmit audio level so that the ALC does not act, automatically or by hand
 - **SNAP**: saves the waterfall picture
 - **Macros** F1-F8 with automatic call, name and QTH fill-in
 - **QSO log** in ADIF format, with a dupe check
-- **PSK Reporter**: uploads your reception reports and shows who heard you
+- **PSK Reporter**: uploads your reception reports and shows who heard you, also on an offline map
+- Interface size 100 % or 150 %
 - Runs on **Linux** (X11 + ALSA) and **Windows 10/11** (single `digipan.exe`)
 
 ## Pages

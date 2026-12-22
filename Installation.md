@@ -15,14 +15,14 @@ sudo apt install build-essential libx11-dev libasound2-dev libhamlib-utils curl
 Build and run:
 
 ```
-tar xzf digipan-next-0.6.tar.gz
-cd digipan-next-0.6
+tar xzf digipan-next-0.7.tar.gz
+cd digipan-next-0.7
 make
 ./digipan -c HG0MV          # use your own callsign
 sudo make install           # optional: installs to /usr/local/bin
 ```
 
-Uninstall with `sudo make uninstall`. The compiler warnings (misleading indentation, unused `draw_spectrum`, format truncation) are harmless.
+Uninstall with `sudo make uninstall`.
 
 On Wayland the window can look odd. Log in with the **Ubuntu on Xorg** session if you see problems.
 

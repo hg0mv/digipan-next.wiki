@@ -18,7 +18,7 @@ DigiPan Next runs on **Windows 10 and 11 (64 bit)**.
 2. Pick the radio's sound card in **Audio input**, for example `Microphone (USB Audio CODEC)`.
 3. By default (**Same as input**) transmit audio goes to the matching output, `Speakers (USB Audio CODEC)`; the match uses the name in the last parentheses.
    If it goes to the wrong output, choose it in the **OUTPUT (TX)** column of the *Audio input* menu.
-4. Set the output volume in the Windows sound settings so that the ALC of the radio does not move.
+4. Set the output volume in the Windows sound settings so that the ALC of the radio does not move, or use the **TX level** button (see [Audio Setup](Audio-setup)).
    Turn off **Audio enhancements** in the device properties.
 
 ## CAT (Yaesu FT-891 example)

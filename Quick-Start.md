@@ -13,6 +13,6 @@
    A channel that has been silent for one minute is closed.
 8. **Log QSO** saves the QSO to the ADIF log. See [Logbook](Logbook).
 
-**Important:** set the sound level so that the ALC of the radio does not move. Overdriving a PSK signal splatters across the band.
+**Important:** set the sound level so that the ALC of the radio does not move (the **TX level** button helps, see [Audio Setup](Audio-setup)). Overdriving a PSK signal splatters across the band.
 
 Your first transmission should go into a dummy load.

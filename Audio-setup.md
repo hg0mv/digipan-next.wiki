@@ -13,14 +13,12 @@ The program works with **8000 Hz mono** audio.
 See the [Windows](Windows) page. The most common problem is that microphone access is switched off in the Windows privacy settings.
 
 ## Setting the transmit level
-The radio's **ALC** must not act. Open **TX level** in the title strip (not yet in the 0.6 download):
+The radio's **ALC** must not act. Open **TX level** in the title strip:
 
 - **Automatic** (needs CAT): a steady tone on the tuned frequency, raised step by step while the program reads the radio's ALC, power and SWR; it stops just below the point where the ALC acts. Press **Apply** to keep the level.
 - **Manual**: set the level with the slider, `<` `>`, the arrow keys or the mouse wheel while the tone is on. Without CAT watch the ALC meter on the radio.
 
 The range is -40 .. +6 dB (0 dB is the normal level, config `txlevel`). Esc stops the tone, an SWR above 3 stops the tone, and the tone ends after 60 s at the latest. If even +6 dB is not enough, or -40 dB is too much, change the sound card's volume with the system mixer. Try it on a dummy load first.
-
-In version 0.6 set the level with the system mixer: raise it until the radio shows power, then lower it until the ALC meter does not move at all.
 
 PSK needs a clean linear signal. Overdriving it produces a wide splatter on the neighbouring frequencies.
 A weak but clean signal is always better than a strong, distorted one.

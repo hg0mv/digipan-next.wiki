@@ -3,7 +3,7 @@
 A **DigiPan Next** ingyenes BPSK31 és PskDX adó-vevő program Linuxra és Windowsra (C nyelven, GPLv3). Vízesés, többcsatornás dekódolás, AFC,
 CAT PTT (Hamlib rigctld, a program maga indítja), makrók, ADIF napló és PSK Reporter.
 
-> **0.6-os verzió.** Letöltés: [releases](https://github.com/hg0mv/digipan-next/releases). Az első adást műantennára végezd. Saját felelősségre használható.
+> **0.7-es verzió.** Letöltés: [releases](https://github.com/hg0mv/digipan-next/releases). Az első adást műantennára végezd. Saját felelősségre használható.
 
 ## Telepítés
 **Linux (Ubuntu/Debian):**
@@ -24,9 +24,9 @@ az asztali alkalmazásoknak, különben a vízesés üres marad.
 5. **Mode** gomb: BPSK31, PskDX, PskDX-deep. PskDX-nél az **Enter** küldi a szöveget.
 6. **Auto RX** (csak BPSK31): 500-3000 Hz között magától keres jeleket és csatornát nyit nekik.
 7. **Log QSO**: ADIF naplóba ment (`~/digipan_log.adi`, Windows: `%USERPROFILE%\digipan_log.adi`).
-8. **Hangszint**: úgy állítsd, hogy a rádió ALC kijelzője ne mozduljon. Túlvezérlés esetén a jel szétfröccsen a sávban.
+8. **Hangszint**: úgy állítsd, hogy a rádió ALC kijelzője ne mozduljon (ebben a **TX level** gomb segít). Túlvezérlés esetén a jel szétfröccsen a sávban.
 
-## Még kiadatlan újdonságok (a `main` ágban)
+## Újdonságok a 0.7-ben
 - **TX level** gomb (felső sáv): a kimenő hangszint beállítása, hogy a rádió ALC-je ne működjön. **Automatic** (CAT kell): folyamatos hanggal lépésenként emeli a szintet, és az ALC, teljesítmény, SWR alapján áll meg. **Manual**: csúszkával. A talált szintet az **Apply** menti. Esc, 3 feletti SWR vagy 60 s leállítja a hangot. Először műterhelésen próbáld ki.
 - **Size** gomb: 100 % vagy 150 % méret (nagyobb betűk és gombok).
 - **Térkép** a téged hallókról: PSK Reporter ablak, **Map** gomb. Saját, offline térkép a lokátorod körül (vagy világtérkép), a pontok színe az SNR; görgő: nagyítás, húzás: mozgatás, Esc: bezárás.

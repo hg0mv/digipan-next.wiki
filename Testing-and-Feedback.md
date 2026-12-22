@@ -33,7 +33,7 @@ Please report problems and your experience: Linux distribution and version (or W
 - [ ] The picture is sharp at your screen resolution and scaling
 - [ ] Please add the Windows version, audio device name and COM port chip (Silicon Labs, FTDI ...)
 
-## Not yet released (build from `main`)
+## New in 0.7
 - [ ] TX level, Manual: the tone keys the radio, the slider changes the drive, ALC / power / SWR are shown with CAT
 - [ ] TX level, Automatic: at the found level the radio's ALC meter does not move
 - [ ] Esc, closing the dialog and the 60 s limit all release the PTT
